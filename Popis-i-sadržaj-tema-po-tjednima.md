@@ -1,7 +1,7 @@
 # Popis i sadržaj tema po tjednima
 
 
-| tjedan        | mehanika                                           | tema     | pismo     | ciljevi | listić | DZ | dodatno | status |
+| tjedan        | mehanika                                           | tema     | pismo     | ciljevi | listić | DZ | dodatno | OK |
 | :------------ |:--------------------------------------------------:|:--------:|:---------:|:---:|:---:|:---:|:---:|:---:|
 | 1             | pregled jezika - gramatika,sustav pisanja i izgovor|          |           |([link](https://github.com/Makoto-hr-jp/makoto-japanski/blob/master/radionice/pocetni/lekcije/001_uvod/release/001_ciljevi_i_napomene.pdf))|([link](https://github.com/Makoto-hr-jp/makoto-japanski/blob/master/radionice/pocetni/lekcije/001_uvod/release/001_uvod.pdf))|~|([link](https://github.com/Makoto-hr-jp/makoto-japanski/blob/master/radionice/pocetni/lekcije/001_uvod/release/001_ciljevi_i_napomene.pdf))| O |
 | 2             | izgovor i hiragana                                 |          | hiragana  |([link](https://github.com/Makoto-hr-jp/makoto-japanski/blob/master/radionice/pocetni/lekcije/002_hiragana/release/002_ciljevi_i_napomene.pdf))|([link](https://github.com/Makoto-hr-jp/makoto-japanski/blob/master/radionice/pocetni/lekcije/002_hiragana/release/002_hiragana.pdf))|([link](https://github.com/Makoto-hr-jp/makoto-japanski/blob/master/radionice/pocetni/lekcije/002_hiragana/release/002_DZ.pdf))|([link](https://github.com/Makoto-hr-jp/makoto-japanski/blob/master/radionice/pocetni/lekcije/002_hiragana/release/002_ciljevi_i_napomene.pdf))| O |
